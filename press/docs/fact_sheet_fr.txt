@@ -1,0 +1,38 @@
+FOLD FORTRESS
+Un roguelite de défense de château qui se joue au poker. Une Paire envoie les archers. Une Quinte royale réveille le dragon.
+
+Développeur: Foxtaming, studio d’un seul développeur, en France
+Sortie: App Store : bientôt; Google Play : 21 novembre 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+Plateformes: iPhone, iPad, Android
+Prix: Gratuit. Pubs récompensées facultatives et achats intégrés ; l’achat Sans pubs retire les pubs entre les parties.
+Genre: Roguelite, stratégie de cartes, défense de château. Un joueur.
+Langues: Français, anglais
+En chiffres: 4 royaumes et 4 boss, 10 combos et leurs unités, 50 reliques, 25 jokers, 10 potions, 22 Combos légendaires, 6 commandants, 9 Bastions, 59 Exploits, les paliers Héroïques I à X, 8 règles de Siège de la semaine.
+Site: https://fox1304.github.io/fold-fortress-site/
+Kit presse: https://fox1304.github.io/fold-fortress-site/press/fr/
+Bande-annonce: https://youtu.be/U8P2o_dSHUo
+Contact presse: thomas.sobstyl@me.com
+
+Paire: Les archers tirent une volée dans un couloir
+Double paire: Les Jumeaux arbalétriers frappent un bloc de 2×2
+Brelan: Les chevaliers chargent un couloir et repoussent l’ennemi
+Suite: Les lanciers balaient toute une rangée
+Couleur: Un mage de bataille lance la magie de sa couleur : feu, givre, nature ou tempête
+Full: La baliste écrase une zone de 3×3
+Carré: Le paladin frappe en croix de lumière
+Quinte flush: Les Griffons plongent sur trois colonnes
+Quinte royale: Le Dragon royal embrase tout le plateau
+
+Est-ce un jeu d’argent ?
+Non. Il emprunte au poker ses combos, comme un langage de puzzle, et rien d’autre : ni jetons, ni mises, ni paris, ni décor de casino.
+
+Faut-il payer pour gagner ?
+Chaque royaume, commandant, relique et joker se gagne en jouant. Il n’y a ni énergie ni minuteur. Les achats : une option Sans pubs, un Pack de départ, des gemmes et des dos de cartes décoratifs.
+
+Faut-il connaître le poker ?
+Non. Le jeu nomme chaque combo à mesure qu’il se forme, et Pip, le hibou professeur, apprend le reste en un seul combat.
+
+Combien dure une partie ?
+Les parties sont courtes et pensées pour le téléphone : un royaume à la fois, sauvegardé entre les combats.
+
+Tout ce qui figure sur cette page peut être utilisé pour parler de Fold Fortress ou le montrer.

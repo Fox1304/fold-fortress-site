@@ -1,0 +1,38 @@
+FOLD FORTRESS
+A roguelite castle defense played with poker hands. A Pair sends the archers. A Royal Flush wakes the dragon.
+
+Developer: Foxtaming, a one-person studio in France
+Release: App Store: coming soon; Google Play: 21 November 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+Platforms: iPhone, iPad, Android
+Price: Free. Optional rewarded ads and in-app purchases; a No Ads purchase removes the ads between runs.
+Genre: Roguelite, card strategy, castle defense. Single player.
+Languages: English, French
+In numbers: 4 realms and 4 bosses, 10 hands and their units, 50 relics, 25 jokers, 10 potions, 22 Legendary Combos, 6 commanders, 9 Bastions, 59 Feats, Heroic tiers I to X, 8 Weekly Siege rules.
+Website: https://fox1304.github.io/fold-fortress-site/
+Press kit: https://fox1304.github.io/fold-fortress-site/press/
+Trailer: https://youtu.be/U8P2o_dSHUo
+Press contact: thomas.sobstyl@me.com
+
+Pair: Archers loose a volley down a lane
+Two Pair: The Crossbow Twins hit a 2×2 block
+Three of a Kind: Knights charge a lane and knock foes back
+Straight: Lancers sweep a whole row
+Flush: A Battle Mage casts in the suit’s element: fire, frost, nature or storm
+Full House: The Ballista smashes a 3×3 area
+Four of a Kind: The Paladin strikes in a cross of holy light
+Straight Flush: Griffin Riders dive on three columns
+Royal Flush: The Royal Dragon burns the whole board
+
+Is it a gambling game?
+No. It borrows poker’s hands as a puzzle language and nothing else: no chips, no bets, no wagers, no casino imagery.
+
+Is it pay-to-win?
+Every realm, commander, relic and joker is earned by playing. There is no energy and there are no timers. Purchases are a No Ads option, a Starter Bundle, gems and cosmetic card backs.
+
+Do I need to know poker?
+No. The game names every hand as you build it, and Pip, the owl professor, teaches the rest in one short battle.
+
+How long is a run?
+Runs are short and made for a phone: one realm at a time, saved between battles.
+
+Everything on this page may be used to write about or show Fold Fortress.

@@ -1,0 +1,35 @@
+Fold Fortress, un roguelite de défense de château qui se joue au poker, arrive sur l'App Store
+
+France. Foxtaming, studio d'un seul développeur, publiera Fold Fortress sur l'App Store, pour iPhone et iPad. Le jeu est aussi disponible sur Google Play. Il est gratuit.
+
+Fold Fortress est un roguelite de défense de château qui se joue avec cinq cartes en main. Les gobelins marchent sur Hautmur, le dernier château de Valenor, et c'est le combo de poker formé par le joueur qui décide de qui se bat. Une Paire envoie les archers dans un couloir. Un Brelan, et les chevaliers chargent en repoussant tout sur leur passage. Une Couleur appelle un mage de bataille, qui lance la magie de sa couleur : feu, givre, nature ou tempête. Un Full arme la baliste. Une Quinte royale réveille le Dragon royal, qui embrase tout le plateau.
+
+À chaque tour, le joueur peut échanger jusqu'à deux cartes, puis attaquer. Les cartes jouées sont remplacées depuis la pioche, et si les nouvelles forment une Paire ou mieux, l'armée se rallie et frappe à nouveau, plus fort à chaque fois : ×2, ×4, ×7. Quand la main n'est pas prête, il peut fortifier : garder ses cartes, protéger le mur et revenir au tour suivant avec un échange de plus.
+
+Entre les combats, le joueur élève des Bastions sur les remparts et ramasse des reliques, des jokers et des potions (il y en a 50, 25 et 10) qui façonnent chaque partie. Les 4 royaumes s'achèvent chacun sur un boss qui brise une règle : Grukk vole et mélange les cartes, Morgrath envahit le plateau, Malvric vole les reliques et Vulgrim fait fondre la meilleure carte de la main. La défense peut être menée par l'un des 6 commandants, et 22 Combos légendaires sont cachés dans le jeu.
+
+Autour de la campagne : les paliers Héroïques I à X, un Siège sans fin, un Siège de la semaine avec une nouvelle règle chaque lundi, des quêtes du jour, 59 Exploits et 4 saisons qui tournent toutes les trois parties.
+
+Il n'est pas nécessaire de connaître le poker. Le jeu nomme chaque combo à mesure qu'il se forme, et Pip, le hibou professeur, apprend le reste en un seul combat.
+
+Un jeu honnête
+
+- Gratuit, avec des pubs récompensées facultatives et des achats intégrés. L'achat Sans pubs retire les pubs entre les parties.
+- Ni énergie ni minuteur. Chaque royaume, commandant, relique et joker se gagne en jouant.
+- Le jeu emprunte ses combos au poker et rien d'autre : ni jetons, ni mises, ni paris.
+
+Disponibilité
+
+- App Store (iPhone et iPad) : https://apps.apple.com/app/id6822472274
+- Google Play : https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+- Langues : français et anglais
+- Prix : gratuit, avec des achats intégrés facultatifs
+
+Kit presse, avec des captures sans texte, des GIF, les illustrations, la bande-annonce et la fiche du jeu : https://fox1304.github.io/fold-fortress-site/press/fr/
+Bande-annonce : https://youtu.be/U8P2o_dSHUo
+
+À propos de Foxtaming
+
+Foxtaming est le studio d'un développeur indépendant installé en France. Fold Fortress est son premier jeu sur l'App Store et Google Play.
+
+Contact : Thomas, thomas.sobstyl@me.com

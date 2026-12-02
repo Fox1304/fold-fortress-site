@@ -1,0 +1,35 @@
+Fold Fortress, a roguelite castle defense played with poker hands, is coming to the App Store
+
+France. Foxtaming, a one-person studio, is releasing Fold Fortress on the App Store for iPhone and iPad. The game is also available on Google Play. It is free to play.
+
+Fold Fortress is a roguelite castle defense played with a hand of five cards. Goblins march on Highwall, the last castle of Valenor, and the poker hand the player makes decides who fights. A Pair sends archers down a lane. Three of a Kind and the knights charge, knocking everything back. A Flush calls a battle mage who casts in the element of its suit: fire, frost, nature or storm. A Full House loads the ballista. A Royal Flush wakes the Royal Dragon, which burns the whole board.
+
+Each turn the player may swap up to two cards, then attack. The cards played are replaced from the deck, and if the new ones make a Pair or better, the army rallies and strikes again, harder each time: ×2, ×4, ×7. When the hand is not ready, the player can Fortify: keep the cards, shield the wall and come back next turn with an extra swap.
+
+Between battles the player builds Bastions on the castle wall and collects relics, jokers and potions (50, 25 and 10 of them) that shape each run. Each of the 4 realms ends on a boss who breaks a rule: Grukk steals and shuffles the player's cards, Morgrath fills the board, Malvric takes relics and Vulgrim melts the best card in hand. The defense can be led by any of 6 commanders, and 22 Legendary Combos are hidden for players to find.
+
+Around the campaign: Heroic tiers I to X, an Endless Siege, a Weekly Siege with a new rule every Monday, daily quests, 59 Feats and 4 seasons that turn every three runs.
+
+No knowledge of poker is needed. The game names every hand as it is built, and Pip, the owl professor, teaches the rest in one short battle.
+
+Fair by design
+
+- Free, with optional rewarded ads and in-app purchases. A No Ads purchase removes the ads between runs.
+- No energy and no timers. Every realm, commander, relic and joker is earned by playing.
+- The game borrows poker's hands and nothing else: no chips, no bets, no wagers.
+
+Availability
+
+- App Store (iPhone and iPad): https://apps.apple.com/app/id6822472274
+- Google Play: https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+- Languages: English and French
+- Price: free, with optional in-app purchases
+
+Press kit, with clean screenshots, GIFs, key art, the trailer and a fact sheet: https://fox1304.github.io/fold-fortress-site/press/
+Trailer: https://youtu.be/U8P2o_dSHUo
+
+About Foxtaming
+
+Foxtaming is the studio of one independent developer in France. Fold Fortress is its first game on the App Store and Google Play.
+
+Contact: Thomas, thomas.sobstyl@me.com
