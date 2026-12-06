@@ -141,6 +141,17 @@ h3 {
   text-decoration: none;
 }
 
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0 0;
+}
+
+.stores .badge {
+  margin-top: 0;
+}
+
 .note {
   color: var(--mist);
   font-size: 15px;

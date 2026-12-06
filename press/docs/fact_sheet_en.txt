@@ -2,7 +2,7 @@ FOLD FORTRESS
 A roguelite castle defense played with poker hands. A Pair sends the archers. A Royal Flush wakes the dragon.
 
 Developer: Foxtaming, a one-person studio in France
-Release: App Store: coming soon; Google Play: 21 November 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+Release: App Store: 6 December 2026 https://apps.apple.com/app/id6822472274; Google Play: 21 November 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
 Platforms: iPhone, iPad, Android
 Price: Free. Optional rewarded ads and in-app purchases; a No Ads purchase removes the ads between runs.
 Genre: Roguelite, card strategy, castle defense. Single player.

@@ -2,7 +2,7 @@ FOLD FORTRESS
 Un roguelite de défense de château qui se joue au poker. Une Paire envoie les archers. Une Quinte royale réveille le dragon.
 
 Développeur: Foxtaming, studio d’un seul développeur, en France
-Sortie: App Store : bientôt; Google Play : 21 novembre 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
+Sortie: App Store : 6 décembre 2026 https://apps.apple.com/app/id6822472274; Google Play : 21 novembre 2026 https://play.google.com/store/apps/details?id=com.foxtaming.acesandarrows
 Plateformes: iPhone, iPad, Android
 Prix: Gratuit. Pubs récompensées facultatives et achats intégrés ; l’achat Sans pubs retire les pubs entre les parties.
 Genre: Roguelite, stratégie de cartes, défense de château. Un joueur.
