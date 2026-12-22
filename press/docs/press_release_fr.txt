@@ -8,7 +8,7 @@ Fold Fortress est un roguelite de défense de château qui se joue avec cinq car
 
 Entre les combats, le joueur élève des Bastions sur les remparts et ramasse des reliques, des jokers et des potions (il y en a 50, 25 et 10) qui façonnent chaque partie. Les 4 royaumes s'achèvent chacun sur un boss qui brise une règle : Grukk vole et mélange les cartes, Morgrath envahit le plateau, Malvric vole les reliques et Vulgrim fait fondre la meilleure carte de la main. La défense peut être menée par l'un des 6 commandants, et 22 Combos légendaires sont cachés dans le jeu.
 
-Autour de la campagne : les paliers Héroïques I à X, un Siège sans fin, un Siège de la semaine avec une nouvelle règle chaque lundi, des quêtes du jour, 59 Exploits et 4 saisons qui tournent toutes les trois parties.
+Autour de la campagne : les paliers Héroïques I à X, un Siège sans fin, un Siège de la semaine avec une nouvelle règle chaque lundi, des quêtes du jour, 62 Exploits et 4 saisons qui tournent toutes les trois parties.
 
 Il n'est pas nécessaire de connaître le poker. Le jeu nomme chaque combo à mesure qu'il se forme, et Pip, le hibou professeur, apprend le reste en un seul combat.
 

@@ -7,7 +7,7 @@ Platforms: iPhone, iPad, Android
 Price: Free. Optional rewarded ads and in-app purchases; a No Ads purchase removes the ads between runs.
 Genre: Roguelite, card strategy, castle defense. Single player.
 Languages: English, French
-In numbers: 4 realms and 4 bosses, 10 hands and their units, 50 relics, 25 jokers, 10 potions, 22 Legendary Combos, 6 commanders, 9 Bastions, 59 Feats, Heroic tiers I to X, 8 Weekly Siege rules.
+In numbers: 4 realms and 4 bosses, 10 hands and their units, 50 relics, 25 jokers, 10 potions, 22 Legendary Combos, 6 commanders, 9 Bastions, 62 Feats, Heroic tiers I to X, 8 Weekly Siege rules.
 Website: https://fox1304.github.io/fold-fortress-site/
 Press kit: https://fox1304.github.io/fold-fortress-site/press/
 Trailer: https://youtu.be/U8P2o_dSHUo
