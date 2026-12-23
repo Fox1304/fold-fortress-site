@@ -6,9 +6,9 @@ Fold Fortress est un roguelite de défense de château qui se joue avec cinq car
 
 À chaque tour, le joueur peut échanger jusqu'à deux cartes, puis attaquer. Les cartes jouées sont remplacées depuis la pioche, et si les nouvelles forment une Paire ou mieux, l'armée se rallie et frappe à nouveau, plus fort à chaque fois : ×2, ×4, ×7. Quand la main n'est pas prête, il peut fortifier : garder ses cartes, protéger le mur et revenir au tour suivant avec un échange de plus.
 
-Entre les combats, le joueur élève des Bastions sur les remparts et ramasse des reliques, des jokers et des potions (il y en a 50, 25 et 10) qui façonnent chaque partie. Les 4 royaumes s'achèvent chacun sur un boss qui brise une règle : Grukk vole et mélange les cartes, Morgrath envahit le plateau, Malvric vole les reliques et Vulgrim fait fondre la meilleure carte de la main. La défense peut être menée par l'un des 6 commandants, et 22 Combos légendaires sont cachés dans le jeu.
+Entre les combats, le joueur élève des Bastions sur les remparts et ramasse des reliques, des jokers et des potions (il y en a 70, 35 et 10) qui façonnent chaque partie. Les 6 royaumes s'achèvent chacun sur un boss qui brise une règle : Grukk vole et mélange les cartes, Morgrath envahit le plateau, Malvric vole les reliques et Vulgrim fait fondre la meilleure carte de la main. La défense peut être menée par l'un des 8 commandants, et 22 Combos légendaires sont cachés dans le jeu.
 
-Autour de la campagne : les paliers Héroïques I à X, un Siège sans fin, un Siège de la semaine avec une nouvelle règle chaque lundi, des quêtes du jour, 62 Exploits et 4 saisons qui tournent toutes les trois parties.
+Autour de la campagne : les paliers Héroïques I à X, un Siège sans fin, un Siège de la semaine avec une nouvelle règle chaque lundi, des quêtes du jour, 64 Exploits et 4 saisons qui tournent toutes les trois parties.
 
 Il n'est pas nécessaire de connaître le poker. Le jeu nomme chaque combo à mesure qu'il se forme, et Pip, le hibou professeur, apprend le reste en un seul combat.
 

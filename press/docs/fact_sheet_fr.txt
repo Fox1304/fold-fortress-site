@@ -7,7 +7,7 @@ Plateformes: iPhone, iPad, Android
 Prix: Gratuit. Pubs récompensées facultatives et achats intégrés ; l’achat Sans pubs retire les pubs entre les parties.
 Genre: Roguelite, stratégie de cartes, défense de château. Un joueur.
 Langues: Français, anglais
-En chiffres: 4 royaumes et 4 boss, 10 combos et leurs unités, 50 reliques, 25 jokers, 10 potions, 22 Combos légendaires, 6 commandants, 9 Bastions, 62 Exploits, les paliers Héroïques I à X, 8 règles de Siège de la semaine.
+En chiffres: 6 royaumes et 6 boss, 10 combos et leurs unités, 70 reliques, 35 jokers, 10 potions, 22 Combos légendaires, 8 commandants, 9 Bastions, 64 Exploits, les paliers Héroïques I à X, 20 règles de Siège de la semaine.
 Site: https://fox1304.github.io/fold-fortress-site/
 Kit presse: https://fox1304.github.io/fold-fortress-site/press/fr/
 Bande-annonce: https://youtu.be/U8P2o_dSHUo
