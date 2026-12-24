@@ -17,6 +17,7 @@ Fair by design
 - Free, with optional rewarded ads and in-app purchases. A No Ads purchase removes the ads between runs.
 - No energy and no timers. Every realm, commander, relic and joker is earned by playing.
 - The game borrows poker's hands and nothing else: no chips, no bets, no wagers.
+- The whole game plays offline.
 
 Availability
 

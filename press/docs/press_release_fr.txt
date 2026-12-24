@@ -17,6 +17,7 @@ Un jeu honnête
 - Gratuit, avec des pubs récompensées facultatives et des achats intégrés. L'achat Sans pubs retire les pubs entre les parties.
 - Ni énergie ni minuteur. Chaque royaume, commandant, relique et joker se gagne en jouant.
 - Le jeu emprunte ses combos au poker et rien d'autre : ni jetons, ni mises, ni paris.
+- Tout le jeu se joue hors ligne.
 
 Disponibilité
 
